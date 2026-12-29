@@ -1,8 +1,18 @@
 # Fifth-Arduino-Project-LED-Even-Odd-Divisible-by-5-
-refresher 
-## Update
+Getting back into hardware!
+
+## Workflow/Breadboard
+Same board set up as project 4
+
+## Description 
+Odd- RLED
+Even- GLED
+Divisible by 5- YLED
+YLED takes priority over GLED or RLED
+1-50 button press range and 51st press is the reset
 
 ## Code
+```cpp
 
 const int buttonPin = 2;
 const int redLedPin = 9;
